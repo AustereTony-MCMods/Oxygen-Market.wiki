@@ -6,7 +6,7 @@ _This is for both server and client_
 
 ### Navigation
 
-Configuration
+[Configuration](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Configuration)
 
 Items Blacklist
 
