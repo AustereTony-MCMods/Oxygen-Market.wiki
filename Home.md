@@ -8,6 +8,6 @@ _This is for both server and client_
 
 [Configuration](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Configuration)
 
-Items Blacklist
+[Items Blacklist](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Items-Blacklist)
 
 Privileges
