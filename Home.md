@@ -10,4 +10,4 @@ _This is for both server and client_
 
 [Items Blacklist](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Items-Blacklist)
 
-Privileges
+[Privileges](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Privileges)
