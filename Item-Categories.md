@@ -12,6 +12,6 @@ Categories and subcategories are configured through the file "item_categories.js
 
 Standard file can be found [here](https://github.com/AustereTony-MCMods/Oxygen-Trade/blob/master/src/main/resources/assets/oxygen_trade/item_categories.json).
 
-Regardless of the contents of the file, the "All" category will be created, which is used to display all available items. Also, the "All" subcategories will be added to each category to display all the items available in this category.
+Regardless of the contents of the file, the category without filtering (named "All") will be created, it is used to display all available items. Also, subcategories without filtering will be added to each category to display all the items available for this category.
 
 If you make changes to "item_categories.json", you must also update the version in "item_categories_version.txt". Version is determined as "long" number, just increase it by one (1), this will ensure synchronization with clients.
