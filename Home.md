@@ -1,13 +1,21 @@
-Modification adds a global online store for players, allowing you to trade blocks and items. The currency used is the digital currency "oxygen coins" or any other currency connected using the Currency Provider. Items and currency are sent to the player by mail.
+# Oxygen: Trade
 
-**Supported MC versions: 1.12.2**
+***RU version: [link](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Home-RU)***
 
-_This is for both server and client_
+The module adds a trading platform for players, allowing them to place items for sale and buy items from other players.
+
+_Required on server and client_
+
+**Features:**
+
+  - Ability to buy and sell any items for virtual currency [index 0] in the global store
+ 
+  - Advanced item search system
+ 
+  - Access to global sales history
+ 
+  - The system of offers profitability calculation
 
 ### Navigation
 
-[Configuration](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Configuration)
-
-[Items Blacklist](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Items-Blacklist)
-
-[Privileges](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Privileges)
+WIP
