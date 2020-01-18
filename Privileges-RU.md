@@ -1,6 +1,6 @@
 # Привилегии Oxygen: Trade
 
-Общие сведения о системе привилегий: [ссылка](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Privileges-RU)
+Общие сведения о системе привилегий: [ссылка](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Privilege-System-RU)
 
 Привилегии, добавляемые Trade:
 
