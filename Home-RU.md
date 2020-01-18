@@ -14,6 +14,8 @@ _Требуется на сервере и клиенте_
  
  - Система расчета привлекательности сделок
 
+Модуль поддерживает чёрный список предметов: [ссылка](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Item-Blacklists-RU)
+
 ### Навигация
 
 [Конфигурация](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Configuration-RU)
