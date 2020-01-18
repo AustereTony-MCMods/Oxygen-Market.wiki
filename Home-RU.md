@@ -16,4 +16,8 @@ _Требуется на сервере и клиенте_
 
 ### Навигация
 
-В процессе написания
+[Конфигурация](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Configuration-RU)
+
+[Привилегии](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Privileges-RU)
+
+[Комманды](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Commands-RU)
