@@ -48,5 +48,5 @@ The maximum number of items (stack size) that a player can place for sale in one
    The percentage of the price charged from the player when creating an offer.
  - "offer_sale_fee_percent" - [int] (synchronized) - commission on the sale (percentage of the total price)
 
-   Percentage of the price held by the system during its sale.
+   Percentage of the price charged by the system during item sale.
    
