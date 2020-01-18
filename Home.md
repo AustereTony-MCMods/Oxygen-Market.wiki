@@ -16,6 +16,8 @@ _Required on server and client_
  
   - The system of offers profitability calculation
 
+Supports item blacklist: [link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Item-Blacklists)
+
 ### Navigation
 
 [Configuration](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Configuration)
