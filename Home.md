@@ -18,4 +18,8 @@ _Required on server and client_
 
 ### Navigation
 
-WIP
+[Configuration](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Configuration)
+
+[Privileges](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Privileges)
+
+[Commands](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Commands)
