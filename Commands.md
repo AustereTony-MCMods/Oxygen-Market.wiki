@@ -6,7 +6,7 @@ Module commands are registered as arguments to the Core commands: "/oxygenc", "/
 
 **Open the trade menu:** "/oxygenop trade -open-menu {target}"
 
-As the receiver ("target") can be used the username or selector (only players, except @a).
+As the target can be used the username or selector (only players, except @a).
 
 **Cancel the offer:** "/oxygenop trade -cancel-offer {offer id} {flag}"
 
