@@ -1,6 +1,6 @@
 # Конфигурация Oxygen: Trade
 
-Общие сведения о конфигурации: [ссылка](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Configuration)
+Общие сведения о конфигурации: [ссылка](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Configuration-RU)
 
 Структура файла:
 
