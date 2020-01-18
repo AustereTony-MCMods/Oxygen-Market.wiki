@@ -20,4 +20,4 @@ _Требуется на сервере и клиенте_
 
 [Привилегии](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Privileges-RU)
 
-[Комманды](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Commands-RU)
+[Команды](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Commands-RU)
