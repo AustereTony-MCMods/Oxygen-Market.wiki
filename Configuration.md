@@ -28,7 +28,8 @@ Server
  - "max_offers_per_player" - [int] (synchronized) - the maximum number of offer per player at a time
 
    The maximum number of offers that a player can place at the same time.
- - "items_per_offer_max_amount" - [int] (synchronized) - the maximum number of items that can be sold in one transaction The maximum number of items (stack size) that a player can place for sale in one offer. it is limited by the value java Short.MAX_VALUE (32767). The value "- 1" means that the maximum stack size will be used as limit.
+ - "items_per_offer_max_amount" - [int] (synchronized) - the maximum number of items that can be sold in one transaction 
+The maximum number of items (stack size) that a player can place for sale in one offer. it is limited by the value java Short.MAX_VALUE (32767). The value "- 1" means that the maximum stack size will be used as limit.
  - "price_max_value" - [long] (synchronized) - maximum offer price
  - "offer_expire_time_hours" - [int] (synchronized) - offer expire time in hours
 
