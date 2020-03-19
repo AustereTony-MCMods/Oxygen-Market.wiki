@@ -1,30 +1,30 @@
-# Oxygen: Trade Configuration
+# Oxygen: Market Configuration
 
 General configuration information: [link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Configuration)
 
 File structure:
 
-![](https://github.com/AustereTony-MCMods/Oxygen-Trade/blob/info/wiki/images/trade_config.png)
+![](https://github.com/AustereTony-MCMods/Oxygen-Market/blob/info/wiki/images/market_config.png)
 
 Parameters:
 
 Client
 
- - "enable_trade_menu_key" [boolean] - enable the "open trading menu" key
+ - "enable_market_menu_key" [boolean] - enable the "open market menu" key
 
-   If "true", then the key binding "open trading menu" will be created and added to the control settings menu.
+   If "true", then the key binding "open market menu" will be created and added to the control settings menu.
  
 Server
 
- - "trade_menu_operations_timeout_millis" - [int] - timeout of operations in the trade menu in milliseconds
+ - "market_menu_operations_timeout_millis" - [int] - timeout of operations in the market menu in milliseconds
 
    The timeout is used to prevent unauthorized buy/cancellation and offer creation operations (in case of modification of the client by intruders). The timeout is reset when the menu is opened using the command and comes after the time specified by this value. For operators timeout disabled.
- - "enable_trade_menu_access_clientside" - [boolean] (synchronized) - allow the client to open the trading menu
+ - "enable_market_menu_access_clientside" - [boolean] (synchronized) - allow the client to open the market menu
 
-   The value of this parameter determines the access rules in the trade menu. If "true", then the player will be able to open the menu in the usual way and make any operations. If "false", then opening the menu for the player will be possible only with chat command and the timeout for operations will be used.
+   The value of this parameter determines the access rules in the menu. If "true", then the player will be able to open menu in the usual way and make any operations. If "false", then opening the menu for the player will be possible only with chat command and the timeout for operations will be used.
  - "enable_self_purchase" - [boolean] - allow the self-purchase
 
-   The parameter determines the opportunity for the player who crated an offer to buy own items. Such an opportunity can lead to fraud in the increase in the value of the items - calculation system of offers profitability will count these transactions.
+   The parameter determines the opportunity for the player who crated an offer to buy own items. 
  - "max_offers_per_player" - [int] (synchronized) - the maximum number of offer per player at a time
 
    The maximum number of offers that a player can place at the same time.
