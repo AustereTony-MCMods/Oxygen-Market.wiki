@@ -1,4 +1,4 @@
-# Oxygen: Trade
+# Oxygen: Market (Trade)
 
 Модуль добавляет торговую площадку для игроков, позволяющую им размещать предметы на продажу и покупать их у других игроков.
 
@@ -18,8 +18,8 @@ _Требуется на сервере и клиенте_
 
 ### Навигация
 
-[Конфигурация](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Configuration-RU)
+[Конфигурация](https://github.com/AustereTony-MCMods/Oxygen-Market/wiki/Configuration-RU)
 
-[Привилегии](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Privileges-RU)
+[Привилегии](https://github.com/AustereTony-MCMods/Oxygen-Market/wiki/Privileges-RU)
 
-[Команды](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Commands-RU)
+[Команды](https://github.com/AustereTony-MCMods/Oxygen-Market/wiki/Commands-RU)
