@@ -1,6 +1,6 @@
-# Oxygen: Trade
+# Oxygen: Market (Trade)
 
-***RU version: [link](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Home-RU)***
+***RU version: [link](https://github.com/AustereTony-MCMods/Oxygen-Market/wiki/Home-RU)***
 
 The module adds a trading platform for players, allowing them to place items for sale and buy items from other players.
 
@@ -20,8 +20,8 @@ Supports item blacklist: [link](https://github.com/AustereTony-MCMods/Oxygen-Cor
 
 ### Navigation
 
-[Configuration](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Configuration)
+[Configuration](https://github.com/AustereTony-MCMods/Oxygen-Market/wiki/Configuration)
 
-[Privileges](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Privileges)
+[Privileges](https://github.com/AustereTony-MCMods/Oxygen-Market/wiki/Privileges)
 
-[Commands](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Commands)
+[Commands](https://github.com/AustereTony-MCMods/Oxygen-Market/wiki/Commands)
