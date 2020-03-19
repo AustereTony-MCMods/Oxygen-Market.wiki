@@ -2,7 +2,7 @@
 
 Privilege System general information: [link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Privilege-System)
 
-Privileges added by Trade:
+Privileges added by **Market**:
 
  - "market:maxOffersPerPlayer" [id - 1000, type - BOOLEAN] - the maximum number of offers per player at a time
  - "market:marketAccess" [id - 1001, type - BOOLEAN] - the ability to access the trading menu
